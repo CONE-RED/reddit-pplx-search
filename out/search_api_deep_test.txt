@@ -1,0 +1,51 @@
+================================================================================
+DEEP SEARCH API INVESTIGATION
+================================================================================
+Goal: Get Reddit results using Search API ONLY (no Sonar)
+API Key: pplx-WiqfVETxY5OYlwA...3HkpbTaXN4
+
+APPROACH 1: Search 'site:reddit.com' in query (Google-style)
+--------------------------------------------------------------------------------
+Query: site:reddit.com AI agents multi-agent systems
+
+❌ Error: 'Result' object has no attribute 'get'
+
+APPROACH 2: Natural language query mentioning Reddit
+--------------------------------------------------------------------------------
+Query: Reddit discussions about AI agents and multi-agent systems
+
+❌ Error: 'Result' object has no attribute 'get'
+
+APPROACH 3: Domain filter with full URL format
+--------------------------------------------------------------------------------
+Testing: search_domain_filter=['https://www.reddit.com']
+
+⚠️  0 results returned
+
+APPROACH 4: Try old.reddit.com domain
+--------------------------------------------------------------------------------
+⚠️  0 results
+
+APPROACH 5: Test with known working domains
+--------------------------------------------------------------------------------
+Testing: github.com
+  Results: 3
+Testing: stackoverflow.com
+  Results: 0
+Testing: medium.com
+  Results: 0
+Testing: news.ycombinator.com
+  Results: 3
+
+================================================================================
+SUMMARY & FINDINGS
+================================================================================
+
+The Search API domain filter does NOT support reddit.com filtering.
+This is likely due to:
+  1. Reddit blocking web crawlers (robots.txt)
+  2. Reddit API restrictions
+  3. Perplexity Search API limitation
+
+WORKAROUND: Use natural language queries without domain filter,
+then filter results yourself to find Reddit URLs.

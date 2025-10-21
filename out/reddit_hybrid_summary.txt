@@ -1,0 +1,73 @@
+REDDIT RESEARCH - HYBRID SOLUTION
+================================================================================
+
+Method: PRAW (Real Reddit Data) + Perplexity (Semantic Analysis)
+Timestamp: 2025-10-21T14:17:16.834582
+Subreddits: MachineLearning, ArtificialIntelligence, LocalLLaMA
+Lookback: 7 days
+Total Posts: 94
+
+================================================================================
+
+TOP 10 RESULTS:
+
+1. [MachineLearning] [P] Control your house heating system with RL
+   URL: https://www.reddit.com/r/MachineLearning/comments/1o8zbg5/
+   Score: 31 | Comments: 27 | Relevance: 100/100
+   Topics: reinforcement learning, control systems, home automation, custom environments
+   Describes a project controlling home heating using a DQN-based RL agent with a custom Gym-like environment.
+
+2. [MachineLearning] [P] Open-Source Implementation of "Agentic Context Engineering" Paper - Agents that improve by learning from their own execution feedback
+   URL: https://www.reddit.com/r/MachineLearning/comments/1o9yuxv/
+   Score: 28 | Comments: 5 | Relevance: 100/100
+   Topics: AI agents, context engineering, execution feedback, multi-agent systems
+   Details an open-source implementation of agentic context engineering where agents improve via their own feedback with multi-agent interaction.
+
+3. [MachineLearning] [D] Looking for a Reinforcement Learning Environment for a General-Purpose Desktop Agent
+   URL: https://www.reddit.com/r/MachineLearning/comments/1oa9vgl/
+   Score: 8 | Comments: 4 | Relevance: 100/100
+   Topics: reinforcement learning, AI agents, desktop automation, environments
+   Seeks RL environments for training agents to perform general-purpose desktop tasks, aiming at multi-agent capabilities.
+
+4. [MachineLearning] [D] What is the best easy-to-use, open-source framework for creating Agents that can browse the web to retrieve basic statistics on political issues?
+   URL: https://www.reddit.com/r/MachineLearning/comments/1obi9th/
+   Score: 5 | Comments: 5 | Relevance: 100/100
+   Topics: AI agents, web browsing, LLMs, frameworks
+   Requests open-source frameworks for creating LLM-powered agents capable of web browsing to retrieve statistics.
+
+5. [MachineLearning] [p] A multi-pass pipeline for Named Entity Recognition using fuzzy matching and a masked LLM to analyze 25,000+ Reddit comments
+   URL: https://www.reddit.com/r/MachineLearning/comments/1oavw8g/
+   Score: 0 | Comments: 8 | Relevance: 95/100
+   Topics: named entity recognition, LLMs, pipeline design, fuzzy matching
+   Presents a hybrid pipeline for extracting entities and sentiment from Reddit posts using LLMs and fuzzy matching.
+
+6. [MachineLearning] [R] Plain English outperforms JSON for LLM tool calling: +18pp accuracy, -70% variance
+   URL: https://www.reddit.com/r/MachineLearning/comments/1o8szk0/
+   Score: 127 | Comments: 29 | Relevance: 90/100
+   Topics: LLM, tool use, accuracy, prompting
+   Shares findings that LLMs achieve higher accuracy in tool calling when using plain English instructions rather than JSON schemas.
+
+7. [MachineLearning] [D] What are some trendy or emerging topics in AI/ML research beyond LLMs and NLP?
+   URL: https://www.reddit.com/r/MachineLearning/comments/1oa7bb2/
+   Score: 67 | Comments: 46 | Relevance: 90/100
+   Topics: AI research trends, emerging topics, ML domains
+   Requests information on up-and-coming fields in AI and ML research beyond LLMs and NLP.
+
+8. [MachineLearning] [R] Using Rectified Flow Models for Cloud Removal in Satellite Images
+   URL: https://www.reddit.com/r/MachineLearning/comments/1oahlsa/
+   Score: 8 | Comments: 1 | Relevance: 90/100
+   Topics: rectified flow, cloud removal, satellite imagery, deep learning models
+   Explores using Rectified Flow models for removing clouds from satellite images, comparing with other ML approaches.
+
+9. [MachineLearning] Minimizing Mode Collapse in CycleGAN [D]
+   URL: https://www.reddit.com/r/MachineLearning/comments/1obf5bw/
+   Score: 1 | Comments: 0 | Relevance: 90/100
+   Topics: GANs, mode collapse, cycleGAN, training stability
+   Seeks advice on minimizing mode collapse in CycleGANs and discusses generator/discriminator loss behaviors.
+
+10. [MachineLearning] [P]:  Beens-MiniMax:  103M MoE LLM from Scratch
+   URL: https://www.reddit.com/r/MachineLearning/comments/1o9pnaz/
+   Score: 28 | Comments: 1 | Relevance: 85/100
+   Topics: MoE, LLM, language models, training
+   Describes building and training a 103M parameter Mixture-of-Experts LLM from scratch.
+
