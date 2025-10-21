@@ -2,7 +2,7 @@
 
 > **Transforming Reddit's collective wisdom into actionable business intelligence**
 
-Built by **[Cone Red](https://conered.com)** | Powered by PRAW + Perplexity AI
+Built by **[Cone Red](https://cone.red)** | Powered by PRAW + Perplexity AI
 
 ---
 
@@ -593,7 +593,7 @@ Interested in custom AI implementations for your business?
 - Automated reporting
 - Integration with your existing systems
 
-**Contact**: [Your contact information here]
+**Contact**: dima@cone.red
 
 ---
 
